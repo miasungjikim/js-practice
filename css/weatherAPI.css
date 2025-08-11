@@ -27,9 +27,27 @@ div img {
 }
 
 .card {
-    background-color: antiquewhite;
+    border: 3px dotted #333;
     padding-right: 70px;
     padding-left: 20px;
     font-size: 14px;
     line-height: 30px;
+    border-radius: 20px;
+}
+
+input[type=text] {
+    border: none;
+    border-bottom: 2px solid #333;
+}
+
+button {
+    padding: 10px 30px;
+    background-color: gainsboro;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: sandybrown;
 }
