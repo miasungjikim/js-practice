@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WeatherAPI</title>
+  <!-- Google font : Merriweather -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./css/weatherAPI.css">
+  <script src="./script/weatherAPI.js" defer></script>
+</head>
+
+
+
+<body>
+  <div class="enter-box">
+    <h1>What's the weather like?</h1>
+    <img src="./img/flog.png" alt="weather-trip" />
+    <p>
+      I want to go to
+      <input class="cin" type="text" placeholder="enter the country name" />
+      .
+    </p>
+    <p>
+      How's the weather?
+      <button onclick="buttonClicked()">Let's check</button>
+    </p>
+  </div>
+
+  <div class="card-wrapper"></div>
+
+</body>
+
+</html>
